@@ -10,9 +10,7 @@ Simple & User-Friendly – Designed for easy use (e.g., helping family members c
 
 Installation:
 
--Clone the repository:
-
--git clone https://github.com/your-username/voice-bridge.git
+-Clone the repository
 
 -cd voice-bridge
 
